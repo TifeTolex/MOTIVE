@@ -513,7 +513,7 @@ a:focus-visible {
 }
 
 .old-price {
-  display: none;
+  /* display: ; */
   color: #888;
   font-size: 0.9rem;
   font-weight: 700;

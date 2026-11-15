@@ -61,17 +61,10 @@ const PRODUCTS = [
     comingSoon: false
   },
   {
-    id: 8,
-    title: 'Motive Beta Pair',
-    price: 28000,
-    img: '/images/mot 2.png',
-    type: 'accessory',
-    comingSoon: false
-  },
-  {
     id: 9,
     title: 'Motive Beta-Go',
-    price: 8000,
+    price: 10000,
+    priceOld: 8500,
     img: '/images/Go-series.png',
     type: 'accessory',
     comingSoon: false
@@ -80,33 +73,37 @@ const PRODUCTS = [
     id: 10,
     title: 'Motive Long Sleeve',
     price: 15000,
+    priceOld: 17000,
     img: '/images/longsleeve.png',
     type: 'accessory',
-    comingSoon: true
+    comingSoon: false
   },
   {
     id: 11,
     title: 'Motive Hoodie',
-    price: 28000,
+    price: 18000,
+    priceOld  : 20000,
     img: '/images/hoodie.png',
     type: 'accessory',
-    comingSoon: true
+    comingSoon: false
   },
   {
     id: 12,
-    title: 'Motive Joggers',
-    price: 8000,
+    title: 'Motive-NOVA Joggers',
+    price: 13500,
+    priceOld: 15000,
     img: '/images/new-joggers.jpg',
     type: 'accessory',
-    comingSoon: true
+    comingSoon: false
   },
   {
     id: 13,
     title: 'Motive Facecap',
-    price: 7000,
+    price: 8500,
+    priceOld: 10000,
     img: '/images/burgundy cap.jpg',
     type: 'accessory',
-    comingSoon: true
+    comingSoon: false
   }
 ];
 
