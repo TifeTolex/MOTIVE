@@ -63,8 +63,8 @@ const PRODUCTS = [
   {
     id: 9,
     title: 'Motive Beta-Go',
-    price: 10000,
-    priceOld: 8500,
+    price: 8500,
+    priceOld: 10000,
     img: '/images/Go-series.png',
     type: 'accessory',
     comingSoon: false
