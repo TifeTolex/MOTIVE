@@ -7,7 +7,7 @@ const UPCOMING_PRODUCTS = [
   {
     id: 10,
     title: "Motive Long Sleeve",
-    price: 15000,
+    price: 17000,
     img: "/images/longsleeve.png",
     type: "accessory",
     comingSoon: true,
@@ -15,7 +15,7 @@ const UPCOMING_PRODUCTS = [
   {
     id: 11,
     title: "Motive Hoodie",
-    price: 28000,
+    price: 20000,
     img: "/images/hoodie.png",
     type: "accessory",
     comingSoon: true,
@@ -23,7 +23,7 @@ const UPCOMING_PRODUCTS = [
   {
     id: 13,
     title: "Motive Facecap",
-    price: 7000,
+    price: 8500,
     img: "/images/burgundy cap.jpg",
     type: "accessory",
     comingSoon: true,

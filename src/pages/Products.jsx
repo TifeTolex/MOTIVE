@@ -64,7 +64,7 @@ const PRODUCTS = [
     id: 9,
     title: 'Motive Beta-Go',
     price: 8500,
-    priceOld: 10000,
+    // priceOld: 10000,
     img: '/images/Go-series.png',
     type: 'accessory',
     comingSoon: false
@@ -72,8 +72,8 @@ const PRODUCTS = [
   {
     id: 10,
     title: 'Motive Long Sleeve',
-    price: 15000,
-    priceOld: 17000,
+    price: 17000,
+    // priceOld: 17000,
     img: '/images/longsleeve.png',
     type: 'accessory',
     comingSoon: false
@@ -81,8 +81,8 @@ const PRODUCTS = [
   {
     id: 11,
     title: 'Motive Hoodie',
-    price: 18000,
-    priceOld  : 20000,
+    price: 20000,
+    // priceOld  : 20000,
     img: '/images/hoodie.png',
     type: 'accessory',
     comingSoon: false

@@ -9,8 +9,8 @@ const PRODUCTS = [
   {
     id: 10,
     title: 'Motive Long Sleeve',
-    price: 15000,
-    priceOld: 17000,
+    price: 17000,
+    // priceOld: 17000,
     img: '/images/longsleeve.png',
     type: 'accessory',
     comingSoon: false,
@@ -18,8 +18,8 @@ const PRODUCTS = [
   {
     id: 11,
     title: 'Motive Hoodie',
-    price: 18000,
-     priceOld: 20000,
+    price: 20000,
+    //  priceOld: 20000,
     img: '/images/hoodie.png',
     type: 'accessory',
     comingSoon: false,
