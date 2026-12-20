@@ -61,6 +61,14 @@ const PRODUCTS = [
     comingSoon: false
   },
   {
+   id: 8,
+    title: 'Motive Round neck Tee',
+    price: 8500,
+    img: '/images/go series white.png',
+    type: 'accessory',
+    comingSoon: false
+  },
+  {
     id: 9,
     title: 'Motive Beta-Go',
     price: 8500,
