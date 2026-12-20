@@ -15,7 +15,7 @@ const socials = [
   },
   {
     name: "Instagram",
-    url: "https://www.instagram.com/motive.brands?igsh=emQ3bmtsdzR0dHBi",
+    url: "https://www.instagram.com/motive_brandss?knvt=MWhkaGV2dmFleXEwOA==",
     icon: <FaInstagram />,
   },
 ];
